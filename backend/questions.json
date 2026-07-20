@@ -1,0 +1,57 @@
+[
+  {
+    "id": 1,
+    "question": "What is TCP?",
+    "options": [
+      "Transport Layer Protocol",
+      "Routing Protocol",
+      "Database Protocol",
+      "Encryption Protocol"
+    ],
+    "correct_option": 0
+  },
+  {
+    "id": 2,
+    "question": "Which layer adds a header containing source and destination IP addresses?",
+    "options": [
+      "Application Layer",
+      "Network Layer",
+      "Transport Layer",
+      "Data Link Layer"
+    ],
+    "correct_option": 1
+  },
+  {
+    "id": 3,
+    "question": "What does HTTP stand for?",
+    "options": [
+      "HyperText Transfer Protocol",
+      "Hyperlink Text Transmission Protocol",
+      "High Transfer Transport Protocol",
+      "Host Transfer Telemetry Protocol"
+    ],
+    "correct_option": 0
+  },
+  {
+    "id": 4,
+    "question": "Which device operates at the Data Link layer?",
+    "options": [
+      "Switch",
+      "Router",
+      "Hub",
+      "Gateway"
+    ],
+    "correct_option": 0
+  },
+  {
+    "id": 5,
+    "question": "What is the purpose of DNS?",
+    "options": [
+      "Translate domain names to IP addresses",
+      "Encrypt network packets",
+      "Store user passwords",
+      "Manage local network firewalls"
+    ],
+    "correct_option": 0
+  }
+]

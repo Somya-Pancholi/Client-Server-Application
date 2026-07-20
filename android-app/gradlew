@@ -1,0 +1,10 @@
+#!/usr/bin/env bash
+
+##############################################################################
+# Gradle start up script for UN*X
+##############################################################################
+
+set -e
+
+HERE="$(cd "$(dirname "$0")" && pwd)"
+exec "${HERE}/gradle/wrapper/gradle-wrapper.jar" "$@"

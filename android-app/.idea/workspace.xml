@@ -1,0 +1,466 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AndroidLayouts">
+    <shared>
+      <config />
+    </shared>
+  </component>
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="NONE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="b3d3add1-26b0-4080-bc85-35760d5385c0" name="Changes" comment="">
+      <change afterPath="$PROJECT_DIR$/../.gitignore/.idea/vcs.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.gradle/8.6/checksums/checksums.lock" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.gradle/8.6/dependencies-accessors/gc.properties" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.gradle/8.6/executionHistory/executionHistory.bin" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.gradle/8.6/executionHistory/executionHistory.lock" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.gradle/8.6/fileChanges/last-build.bin" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.gradle/8.6/fileHashes/fileHashes.bin" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.gradle/8.6/fileHashes/fileHashes.lock" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.gradle/8.6/fileHashes/resourceHashesCache.bin" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.gradle/8.6/gc.properties" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.gradle/buildOutputCleanup/buildOutputCleanup.lock" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.gradle/buildOutputCleanup/cache.properties" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.gradle/buildOutputCleanup/outputFiles.bin" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.gradle/file-system.probe" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.gradle/vcs-1/gc.properties" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/.gitignore" beforeDir="false" afterPath="$PROJECT_DIR$/../.gitignore/.idea/.gitignore" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/.name" beforeDir="false" afterPath="$PROJECT_DIR$/../.gitignore/.idea/.name" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/AndroidProjectSystem.xml" beforeDir="false" afterPath="$PROJECT_DIR$/../.gitignore/.idea/AndroidProjectSystem.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/caches/deviceStreaming.xml" beforeDir="false" afterPath="$PROJECT_DIR$/../.gitignore/.idea/caches/deviceStreaming.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/compiler.xml" beforeDir="false" afterPath="$PROJECT_DIR$/../.gitignore/.idea/compiler.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/deploymentTargetSelector.xml" beforeDir="false" afterPath="$PROJECT_DIR$/../.gitignore/.idea/deploymentTargetSelector.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/deviceManager.xml" beforeDir="false" afterPath="$PROJECT_DIR$/../.gitignore/.idea/deviceManager.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/gradle.xml" beforeDir="false" afterPath="$PROJECT_DIR$/../.gitignore/.idea/gradle.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/migrations.xml" beforeDir="false" afterPath="$PROJECT_DIR$/../.gitignore/.idea/migrations.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/misc.xml" beforeDir="false" afterPath="$PROJECT_DIR$/../.gitignore/.idea/misc.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/runConfigurations.xml" beforeDir="false" afterPath="$PROJECT_DIR$/../.gitignore/.idea/runConfigurations.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/gradle-8.4-bin.zip" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/gradle-8.6-all.zip" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/gradle_8_4_tmp/gradle-8.4/LICENSE" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/gradle_8_4_tmp/gradle-8.4/NOTICE" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/gradle_8_4_tmp/gradle-8.4/README" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/gradle_8_4_tmp/gradle-8.4/bin/gradle" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/gradle_8_4_tmp/gradle-8.4/bin/gradle.bat" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/gradle_8_4_tmp/gradle-8.4/init.d/readme.txt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/gradle_8_4_tmp/gradle-8.4/lib/HikariCP-4.0.3.jar" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/gradle_8_4_tmp/gradle-8.4/lib/agents/gradle-instrumentation-agent-8.4.jar" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/gradle_8_4_tmp/gradle-8.4/lib/annotations-24.0.1.jar" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/gradle_8_4_tmp/gradle-8.4/lib/ant-1.10.13.jar" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/gradle_8_4_tmp/gradle-8.4/lib/ant-antlr-1.10.12.jar" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/gradle_8_4_tmp/gradle-8.4/lib/ant-junit-1.10.12.jar" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/gradle_8_4_tmp/gradle-8.4/lib/ant-launcher-1.10.13.jar" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/gradle_8_4_tmp/gradle-8.4/lib/antlr4-runtime-4.7.2.jar" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/gradle_8_4_tmp/gradle-8.4/lib/asm-9.5.jar" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/gradle_8_4_tmp/gradle-8.4/lib/asm-commons-9.5.jar" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/gradle_8_4_tmp/gradle-8.4/lib/asm-tree-9.5.jar" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/gradle_8_4_tmp/gradle-8.4/lib/commons-compress-1.21.jar" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/gradle_8_4_tmp/gradle-8.4/lib/commons-io-2.11.0.jar" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/gradle_8_4_tmp/gradle-8.4/lib/commons-lang-2.6.jar" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/gradle_8_4_tmp/gradle-8.4/lib/failureaccess-1.0.1.jar" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/gradle_8_4_tmp/gradle-8.4/lib/fastutil-8.5.2-min.jar" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/gradle_8_4_tmp/gradle-8.4/lib/file-events-0.22-milestone-25.jar" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/gradle_8_4_tmp/gradle-8.4/lib/file-events-linux-aarch64-0.22-milestone-25.jar" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/gradle_8_4_tmp/gradle-8.4/lib/file-events-linux-amd64-0.22-milestone-25.jar" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/gradle_8_4_tmp/gradle-8.4/lib/file-events-osx-aarch64-0.22-milestone-25.jar" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/gradle_8_4_tmp/gradle-8.4/lib/file-events-osx-amd64-0.22-milestone-25.jar" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/gradle_8_4_tmp/gradle-8.4/lib/file-events-windows-amd64-0.22-milestone-25.jar" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/gradle_8_4_tmp/gradle-8.4/lib/file-events-windows-amd64-min-0.22-milestone-25.jar" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/gradle_8_4_tmp/gradle-8.4/lib/file-events-windows-i386-0.22-milestone-25.jar" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/gradle_8_4_tmp/gradle-8.4/lib/file-events-windows-i386-min-0.22-milestone-25.jar" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/gradle_8_4_tmp/gradle-8.4/lib/gradle-api-metadata-8.4.jar" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/gradle_8_4_tmp/gradle-8.4/lib/gradle-base-annotations-8.4.jar" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/gradle_8_4_tmp/gradle-8.4/lib/gradle-base-services-8.4.jar" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/gradle_8_4_tmp/gradle-8.4/lib/gradle-base-services-groovy-8.4.jar" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/gradle_8_4_tmp/gradle-8.4/lib/gradle-bootstrap-8.4.jar" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/gradle_8_4_tmp/gradle-8.4/lib/gradle-build-cache-8.4.jar" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/gradle_8_4_tmp/gradle-8.4/lib/gradle-build-cache-base-8.4.jar" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/gradle_8_4_tmp/gradle-8.4/lib/gradle-build-cache-packaging-8.4.jar" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/gradle_8_4_tmp/gradle-8.4/lib/gradle-build-events-8.4.jar" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/gradle_8_4_tmp/gradle-8.4/lib/gradle-build-operations-8.4.jar" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/gradle_8_4_tmp/gradle-8.4/lib/gradle-build-option-8.4.jar" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/gradle_8_4_tmp/gradle-8.4/lib/gradle-cli-8.4.jar" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/gradle_8_4_tmp/gradle-8.4/lib/gradle-core-8.4.jar" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/gradle_8_4_tmp/gradle-8.4/lib/gradle-core-api-8.4.jar" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/gradle_8_4_tmp/gradle-8.4/lib/gradle-enterprise-logging-8.4.jar" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/gradle_8_4_tmp/gradle-8.4/lib/gradle-enterprise-operations-8.4.jar" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/gradle_8_4_tmp/gradle-8.4/lib/gradle-enterprise-workers-8.4.jar" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/gradle_8_4_tmp/gradle-8.4/lib/gradle-execution-8.4.jar" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/gradle_8_4_tmp/gradle-8.4/lib/gradle-file-collections-8.4.jar" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/gradle_8_4_tmp/gradle-8.4/lib/gradle-file-temp-8.4.jar" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/gradle_8_4_tmp/gradle-8.4/lib/gradle-file-watching-8.4.jar" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/gradle_8_4_tmp/gradle-8.4/lib/gradle-files-8.4.jar" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/gradle_8_4_tmp/gradle-8.4/lib/gradle-functional-8.4.jar" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/gradle_8_4_tmp/gradle-8.4/lib/gradle-hashing-8.4.jar" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/gradle_8_4_tmp/gradle-8.4/lib/gradle-installation-beacon-8.4.jar" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/gradle_8_4_tmp/gradle-8.4/lib/gradle-internal-instrumentation-api-8.4.jar" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/gradle_8_4_tmp/gradle-8.4/lib/gradle-jvm-services-8.4.jar" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/gradle_8_4_tmp/gradle-8.4/lib/gradle-kotlin-dsl-8.4.jar" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/gradle_8_4_tmp/gradle-8.4/lib/gradle-kotlin-dsl-tooling-models-8.4.jar" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/gradle_8_4_tmp/gradle-8.4/lib/gradle-launcher-8.4.jar" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/gradle_8_4_tmp/gradle-8.4/lib/gradle-logging-8.4.jar" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/gradle_8_4_tmp/gradle-8.4/lib/gradle-logging-api-8.4.jar" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/gradle_8_4_tmp/gradle-8.4/lib/gradle-messaging-8.4.jar" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/gradle_8_4_tmp/gradle-8.4/lib/gradle-model-core-8.4.jar" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/gradle_8_4_tmp/gradle-8.4/lib/gradle-model-groovy-8.4.jar" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/gradle_8_4_tmp/gradle-8.4/lib/gradle-native-8.4.jar" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/gradle_8_4_tmp/gradle-8.4/lib/gradle-normalization-java-8.4.jar" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/gradle_8_4_tmp/gradle-8.4/lib/gradle-persistent-cache-8.4.jar" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/gradle_8_4_tmp/gradle-8.4/lib/gradle-problems-8.4.jar" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/gradle_8_4_tmp/gradle-8.4/lib/gradle-process-services-8.4.jar" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/gradle_8_4_tmp/gradle-8.4/lib/gradle-resources-8.4.jar" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/gradle_8_4_tmp/gradle-8.4/lib/gradle-runtime-api-info-8.4.jar" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/gradle_8_4_tmp/gradle-8.4/lib/gradle-snapshots-8.4.jar" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/gradle_8_4_tmp/gradle-8.4/lib/gradle-tooling-api-8.4.jar" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/gradle_8_4_tmp/gradle-8.4/lib/gradle-worker-processes-8.4.jar" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/gradle_8_4_tmp/gradle-8.4/lib/gradle-worker-services-8.4.jar" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/gradle_8_4_tmp/gradle-8.4/lib/gradle-wrapper-shared-8.4.jar" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/gradle_8_4_tmp/gradle-8.4/lib/groovy-3.0.17.jar" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/gradle_8_4_tmp/gradle-8.4/lib/groovy-ant-3.0.17.jar" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/gradle_8_4_tmp/gradle-8.4/lib/groovy-astbuilder-3.0.17.jar" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/gradle_8_4_tmp/gradle-8.4/lib/groovy-console-3.0.17.jar" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/gradle_8_4_tmp/gradle-8.4/lib/groovy-datetime-3.0.17.jar" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/gradle_8_4_tmp/gradle-8.4/lib/groovy-dateutil-3.0.17.jar" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/gradle_8_4_tmp/gradle-8.4/lib/groovy-docgenerator-3.0.17.jar" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/gradle_8_4_tmp/gradle-8.4/lib/groovy-groovydoc-3.0.17.jar" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/gradle_8_4_tmp/gradle-8.4/lib/groovy-json-3.0.17.jar" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/gradle_8_4_tmp/gradle-8.4/lib/groovy-nio-3.0.17.jar" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/gradle_8_4_tmp/gradle-8.4/lib/groovy-sql-3.0.17.jar" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/gradle_8_4_tmp/gradle-8.4/lib/groovy-swing-3.0.17.jar" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/gradle_8_4_tmp/gradle-8.4/lib/groovy-templates-3.0.17.jar" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/gradle_8_4_tmp/gradle-8.4/lib/groovy-test-3.0.17.jar" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/gradle_8_4_tmp/gradle-8.4/lib/groovy-xml-3.0.17.jar" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/gradle_8_4_tmp/gradle-8.4/lib/gson-2.8.9.jar" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/gradle_8_4_tmp/gradle-8.4/lib/guava-32.1.2-jre.jar" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/gradle_8_4_tmp/gradle-8.4/lib/h2-2.2.220.jar" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/gradle_8_4_tmp/gradle-8.4/lib/hamcrest-core-1.3.jar" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/gradle_8_4_tmp/gradle-8.4/lib/jansi-1.18.jar" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/gradle_8_4_tmp/gradle-8.4/lib/javaparser-core-3.17.0.jar" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/gradle_8_4_tmp/gradle-8.4/lib/javax.inject-1.jar" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/gradle_8_4_tmp/gradle-8.4/lib/jcl-over-slf4j-1.7.30.jar" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/gradle_8_4_tmp/gradle-8.4/lib/jsr305-3.0.2.jar" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/gradle_8_4_tmp/gradle-8.4/lib/jul-to-slf4j-1.7.30.jar" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/gradle_8_4_tmp/gradle-8.4/lib/junit-4.13.2.jar" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/gradle_8_4_tmp/gradle-8.4/lib/kotlin-assignment-compiler-plugin-embeddable-1.9.10.jar" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/gradle_8_4_tmp/gradle-8.4/lib/kotlin-compiler-embeddable-1.9.10.jar" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/gradle_8_4_tmp/gradle-8.4/lib/kotlin-daemon-embeddable-1.9.10.jar" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/gradle_8_4_tmp/gradle-8.4/lib/kotlin-reflect-1.9.10.jar" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/gradle_8_4_tmp/gradle-8.4/lib/kotlin-sam-with-receiver-compiler-plugin-1.9.10.jar" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/gradle_8_4_tmp/gradle-8.4/lib/kotlin-script-runtime-1.9.10.jar" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/gradle_8_4_tmp/gradle-8.4/lib/kotlin-scripting-common-1.9.10.jar" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/gradle_8_4_tmp/gradle-8.4/lib/kotlin-scripting-compiler-embeddable-1.9.10.jar" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/gradle_8_4_tmp/gradle-8.4/lib/kotlin-scripting-compiler-impl-embeddable-1.9.10.jar" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/gradle_8_4_tmp/gradle-8.4/lib/kotlin-scripting-jvm-1.9.10.jar" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/gradle_8_4_tmp/gradle-8.4/lib/kotlin-scripting-jvm-host-1.9.10.jar" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/gradle_8_4_tmp/gradle-8.4/lib/kotlin-stdlib-1.9.10.jar" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/gradle_8_4_tmp/gradle-8.4/lib/kotlin-stdlib-common-1.9.10.jar" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/gradle_8_4_tmp/gradle-8.4/lib/kotlinx-metadata-jvm-0.5.0.jar" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/gradle_8_4_tmp/gradle-8.4/lib/kryo-2.24.0.jar" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/gradle_8_4_tmp/gradle-8.4/lib/log4j-over-slf4j-1.7.30.jar" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/gradle_8_4_tmp/gradle-8.4/lib/minlog-1.2.jar" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/gradle_8_4_tmp/gradle-8.4/lib/native-platform-0.22-milestone-25.jar" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/gradle_8_4_tmp/gradle-8.4/lib/native-platform-freebsd-amd64-libcpp-0.22-milestone-25.jar" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/gradle_8_4_tmp/gradle-8.4/lib/native-platform-linux-aarch64-0.22-milestone-25.jar" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/gradle_8_4_tmp/gradle-8.4/lib/native-platform-linux-aarch64-ncurses5-0.22-milestone-25.jar" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/gradle_8_4_tmp/gradle-8.4/lib/native-platform-linux-aarch64-ncurses6-0.22-milestone-25.jar" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/gradle_8_4_tmp/gradle-8.4/lib/native-platform-linux-amd64-0.22-milestone-25.jar" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/gradle_8_4_tmp/gradle-8.4/lib/native-platform-linux-amd64-ncurses5-0.22-milestone-25.jar" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/gradle_8_4_tmp/gradle-8.4/lib/native-platform-linux-amd64-ncurses6-0.22-milestone-25.jar" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/gradle_8_4_tmp/gradle-8.4/lib/native-platform-osx-aarch64-0.22-milestone-25.jar" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/gradle_8_4_tmp/gradle-8.4/lib/native-platform-osx-amd64-0.22-milestone-25.jar" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/gradle_8_4_tmp/gradle-8.4/lib/native-platform-windows-amd64-0.22-milestone-25.jar" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/gradle_8_4_tmp/gradle-8.4/lib/native-platform-windows-amd64-min-0.22-milestone-25.jar" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/gradle_8_4_tmp/gradle-8.4/lib/native-platform-windows-i386-0.22-milestone-25.jar" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/gradle_8_4_tmp/gradle-8.4/lib/native-platform-windows-i386-min-0.22-milestone-25.jar" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/gradle_8_4_tmp/gradle-8.4/lib/objenesis-2.6.jar" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/gradle_8_4_tmp/gradle-8.4/lib/plugins/aws-java-sdk-core-1.12.365.jar" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/gradle_8_4_tmp/gradle-8.4/lib/plugins/aws-java-sdk-kms-1.12.365.jar" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/gradle_8_4_tmp/gradle-8.4/lib/plugins/aws-java-sdk-s3-1.12.365.jar" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/gradle_8_4_tmp/gradle-8.4/lib/plugins/aws-java-sdk-sts-1.12.365.jar" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/gradle_8_4_tmp/gradle-8.4/lib/plugins/bcpg-jdk15on-1.68.jar" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/gradle_8_4_tmp/gradle-8.4/lib/plugins/bcpkix-jdk15on-1.68.jar" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/gradle_8_4_tmp/gradle-8.4/lib/plugins/bcprov-jdk15on-1.68.jar" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/gradle_8_4_tmp/gradle-8.4/lib/plugins/bsh-2.0b6.jar" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/gradle_8_4_tmp/gradle-8.4/lib/plugins/capsule-0.6.3.jar" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/gradle_8_4_tmp/gradle-8.4/lib/plugins/commons-codec-1.15.jar" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/gradle_8_4_tmp/gradle-8.4/lib/plugins/dd-plist-1.21.jar" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/gradle_8_4_tmp/gradle-8.4/lib/plugins/google-api-client-1.34.0.jar" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/gradle_8_4_tmp/gradle-8.4/lib/plugins/google-api-services-storage-v1-rev20220705-1.32.1.jar" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/gradle_8_4_tmp/gradle-8.4/lib/plugins/google-http-client-1.42.2.jar" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/gradle_8_4_tmp/gradle-8.4/lib/plugins/google-http-client-apache-v2-1.42.2.jar" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/gradle_8_4_tmp/gradle-8.4/lib/plugins/google-http-client-gson-1.42.2.jar" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/gradle_8_4_tmp/gradle-8.4/lib/plugins/google-oauth-client-1.34.1.jar" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/gradle_8_4_tmp/gradle-8.4/lib/plugins/gradle-antlr-8.4.jar" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/gradle_8_4_tmp/gradle-8.4/lib/plugins/gradle-base-ide-plugins-8.4.jar" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/gradle_8_4_tmp/gradle-8.4/lib/plugins/gradle-build-cache-http-8.4.jar" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/gradle_8_4_tmp/gradle-8.4/lib/plugins/gradle-build-init-8.4.jar" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/gradle_8_4_tmp/gradle-8.4/lib/plugins/gradle-build-profile-8.4.jar" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/gradle_8_4_tmp/gradle-8.4/lib/plugins/gradle-code-quality-8.4.jar" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/gradle_8_4_tmp/gradle-8.4/lib/plugins/gradle-composite-builds-8.4.jar" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/gradle_8_4_tmp/gradle-8.4/lib/plugins/gradle-configuration-cache-8.4.jar" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/gradle_8_4_tmp/gradle-8.4/lib/plugins/gradle-dependency-management-8.4.jar" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/gradle_8_4_tmp/gradle-8.4/lib/plugins/gradle-diagnostics-8.4.jar" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/gradle_8_4_tmp/gradle-8.4/lib/plugins/gradle-ear-8.4.jar" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/gradle_8_4_tmp/gradle-8.4/lib/plugins/gradle-enterprise-8.4.jar" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/gradle_8_4_tmp/gradle-8.4/lib/plugins/gradle-ide-8.4.jar" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/gradle_8_4_tmp/gradle-8.4/lib/plugins/gradle-ide-native-8.4.jar" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/gradle_8_4_tmp/gradle-8.4/lib/plugins/gradle-ide-plugins-8.4.jar" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/gradle_8_4_tmp/gradle-8.4/lib/plugins/gradle-instrumentation-declarations-8.4.jar" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/gradle_8_4_tmp/gradle-8.4/lib/plugins/gradle-ivy-8.4.jar" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/gradle_8_4_tmp/gradle-8.4/lib/plugins/gradle-jacoco-8.4.jar" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/gradle_8_4_tmp/gradle-8.4/lib/plugins/gradle-java-compiler-plugin-8.4.jar" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/gradle_8_4_tmp/gradle-8.4/lib/plugins/gradle-java-platform-8.4.jar" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/gradle_8_4_tmp/gradle-8.4/lib/plugins/gradle-kotlin-dsl-provider-plugins-8.4.jar" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/gradle_8_4_tmp/gradle-8.4/lib/plugins/gradle-kotlin-dsl-tooling-builders-8.4.jar" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/gradle_8_4_tmp/gradle-8.4/lib/plugins/gradle-language-groovy-8.4.jar" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/gradle_8_4_tmp/gradle-8.4/lib/plugins/gradle-language-java-8.4.jar" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/gradle_8_4_tmp/gradle-8.4/lib/plugins/gradle-language-jvm-8.4.jar" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/gradle_8_4_tmp/gradle-8.4/lib/plugins/gradle-language-native-8.4.jar" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/gradle_8_4_tmp/gradle-8.4/lib/plugins/gradle-maven-8.4.jar" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/gradle_8_4_tmp/gradle-8.4/lib/plugins/gradle-platform-base-8.4.jar" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/gradle_8_4_tmp/gradle-8.4/lib/plugins/gradle-platform-jvm-8.4.jar" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/gradle_8_4_tmp/gradle-8.4/lib/plugins/gradle-platform-native-8.4.jar" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/gradle_8_4_tmp/gradle-8.4/lib/plugins/gradle-plugin-development-8.4.jar" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/gradle_8_4_tmp/gradle-8.4/lib/plugins/gradle-plugin-use-8.4.jar" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/gradle_8_4_tmp/gradle-8.4/lib/plugins/gradle-plugins-8.4.jar" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/gradle_8_4_tmp/gradle-8.4/lib/plugins/gradle-publish-8.4.jar" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/gradle_8_4_tmp/gradle-8.4/lib/plugins/gradle-reporting-8.4.jar" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/gradle_8_4_tmp/gradle-8.4/lib/plugins/gradle-resources-gcs-8.4.jar" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/gradle_8_4_tmp/gradle-8.4/lib/plugins/gradle-resources-http-8.4.jar" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/gradle_8_4_tmp/gradle-8.4/lib/plugins/gradle-resources-s3-8.4.jar" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/gradle_8_4_tmp/gradle-8.4/lib/plugins/gradle-resources-sftp-8.4.jar" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/gradle_8_4_tmp/gradle-8.4/lib/plugins/gradle-scala-8.4.jar" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/gradle_8_4_tmp/gradle-8.4/lib/plugins/gradle-security-8.4.jar" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/gradle_8_4_tmp/gradle-8.4/lib/plugins/gradle-signing-8.4.jar" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/gradle_8_4_tmp/gradle-8.4/lib/plugins/gradle-test-kit-8.4.jar" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/gradle_8_4_tmp/gradle-8.4/lib/plugins/gradle-testing-base-8.4.jar" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/gradle_8_4_tmp/gradle-8.4/lib/plugins/gradle-testing-junit-platform-8.4.jar" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/gradle_8_4_tmp/gradle-8.4/lib/plugins/gradle-testing-jvm-8.4.jar" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/gradle_8_4_tmp/gradle-8.4/lib/plugins/gradle-testing-jvm-infrastructure-8.4.jar" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/gradle_8_4_tmp/gradle-8.4/lib/plugins/gradle-testing-native-8.4.jar" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/gradle_8_4_tmp/gradle-8.4/lib/plugins/gradle-toolchains-jvm-8.4.jar" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/gradle_8_4_tmp/gradle-8.4/lib/plugins/gradle-tooling-api-builders-8.4.jar" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/gradle_8_4_tmp/gradle-8.4/lib/plugins/gradle-tooling-native-8.4.jar" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/gradle_8_4_tmp/gradle-8.4/lib/plugins/gradle-version-control-8.4.jar" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/gradle_8_4_tmp/gradle-8.4/lib/plugins/gradle-war-8.4.jar" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/gradle_8_4_tmp/gradle-8.4/lib/plugins/gradle-workers-8.4.jar" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/gradle_8_4_tmp/gradle-8.4/lib/plugins/gradle-wrapper-8.4.jar" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/gradle_8_4_tmp/gradle-8.4/lib/plugins/grpc-context-1.27.2.jar" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/gradle_8_4_tmp/gradle-8.4/lib/plugins/httpclient-4.5.13.jar" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/gradle_8_4_tmp/gradle-8.4/lib/plugins/httpcore-4.4.14.jar" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/gradle_8_4_tmp/gradle-8.4/lib/plugins/ion-java-1.0.2.jar" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/gradle_8_4_tmp/gradle-8.4/lib/plugins/ivy-2.5.2.jar" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/gradle_8_4_tmp/gradle-8.4/lib/plugins/jackson-annotations-2.14.1.jar" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/gradle_8_4_tmp/gradle-8.4/lib/plugins/jackson-core-2.14.1.jar" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/gradle_8_4_tmp/gradle-8.4/lib/plugins/jackson-databind-2.14.1.jar" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/gradle_8_4_tmp/gradle-8.4/lib/plugins/jakarta.activation-2.0.0.jar" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/gradle_8_4_tmp/gradle-8.4/lib/plugins/jakarta.xml.bind-api-3.0.0.jar" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/gradle_8_4_tmp/gradle-8.4/lib/plugins/jatl-0.2.3.jar" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/gradle_8_4_tmp/gradle-8.4/lib/plugins/jaxb-core-3.0.0.jar" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/gradle_8_4_tmp/gradle-8.4/lib/plugins/jaxb-impl-3.0.0.jar" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/gradle_8_4_tmp/gradle-8.4/lib/plugins/jcifs-1.3.17.jar" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/gradle_8_4_tmp/gradle-8.4/lib/plugins/jcommander-1.78.jar" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/gradle_8_4_tmp/gradle-8.4/lib/plugins/jmespath-java-1.12.365.jar" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/gradle_8_4_tmp/gradle-8.4/lib/plugins/joda-time-2.10.4.jar" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/gradle_8_4_tmp/gradle-8.4/lib/plugins/jsch-0.1.55.jar" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/gradle_8_4_tmp/gradle-8.4/lib/plugins/jsoup-1.15.3.jar" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/gradle_8_4_tmp/gradle-8.4/lib/plugins/junit-platform-commons-1.8.2.jar" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/gradle_8_4_tmp/gradle-8.4/lib/plugins/junit-platform-engine-1.8.2.jar" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/gradle_8_4_tmp/gradle-8.4/lib/plugins/junit-platform-launcher-1.8.2.jar" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/gradle_8_4_tmp/gradle-8.4/lib/plugins/jzlib-1.1.3.jar" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/gradle_8_4_tmp/gradle-8.4/lib/plugins/maven-builder-support-3.9.3.jar" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/gradle_8_4_tmp/gradle-8.4/lib/plugins/maven-model-3.9.3.jar" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/gradle_8_4_tmp/gradle-8.4/lib/plugins/maven-repository-metadata-3.9.3.jar" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/gradle_8_4_tmp/gradle-8.4/lib/plugins/maven-settings-3.9.3.jar" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/gradle_8_4_tmp/gradle-8.4/lib/plugins/maven-settings-builder-3.9.3.jar" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/gradle_8_4_tmp/gradle-8.4/lib/plugins/opencensus-api-0.31.1.jar" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/gradle_8_4_tmp/gradle-8.4/lib/plugins/opencensus-contrib-http-util-0.31.1.jar" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/gradle_8_4_tmp/gradle-8.4/lib/plugins/opentest4j-1.2.0.jar" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/gradle_8_4_tmp/gradle-8.4/lib/plugins/org.eclipse.jgit-5.7.0.202003110725-r.jar" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/gradle_8_4_tmp/gradle-8.4/lib/plugins/plexus-cipher-2.0.jar" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/gradle_8_4_tmp/gradle-8.4/lib/plugins/plexus-interpolation-1.26.jar" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/gradle_8_4_tmp/gradle-8.4/lib/plugins/plexus-sec-dispatcher-2.0.jar" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/gradle_8_4_tmp/gradle-8.4/lib/plugins/plexus-utils-3.5.1.jar" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/gradle_8_4_tmp/gradle-8.4/lib/plugins/snakeyaml-2.0.jar" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/gradle_8_4_tmp/gradle-8.4/lib/plugins/testng-6.3.1.jar" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/gradle_8_4_tmp/gradle-8.4/lib/qdox-1.12.1.jar" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/gradle_8_4_tmp/gradle-8.4/lib/slf4j-api-1.7.30.jar" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/gradle_8_4_tmp/gradle-8.4/lib/tomlj-1.0.0.jar" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/gradle_8_4_tmp/gradle-8.4/lib/trove4j-1.0.20200330.jar" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/gradle_8_4_tmp/gradle-8.4/lib/xml-apis-1.4.01.jar" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/local.properties" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/tmp_wrapper/build.gradle" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/tmp_wrapper/settings.gradle" beforeDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="ClangdSettings">
+    <option name="formatViaClangd" value="false" />
+  </component>
+  <component name="ExecutionTargetManager" SELECTED_TARGET="device_and_snapshot_combo_box_target[LocalEmulator::path=C:\Users\Somya\.android\avd\Pixel_8_Pro.avd]" />
+  <component name="ExternalProjectsData">
+    <projectState path="$PROJECT_DIR$">
+      <ProjectState />
+    </projectState>
+  </component>
+  <component name="ExternalProjectsManager">
+    <system id="GRADLE">
+      <state>
+        <projects_view>
+          <tree_state>
+            <expand>
+              <path>
+                <item name="" type="6a2764b6:ExternalProjectsStructure$RootNode" />
+                <item name="NetworkMCQ" type="f1a62948:ProjectNode" />
+              </path>
+            </expand>
+            <select />
+          </tree_state>
+        </projects_view>
+      </state>
+    </system>
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Class" />
+      </list>
+    </option>
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$/.." />
+  </component>
+  <component name="ProblemsViewState">
+    <option name="selectedTabId" value="CurrentFile" />
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 4
+}</component>
+  <component name="ProjectId" id="3FIUlrmu1bXpCI3Y2PLLnIYFLlR" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "Android App.app.executor": "Run",
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252": "true",
+    "RunOnceActivity.cidr.known.project.marker": "true",
+    "RunOnceActivity.readMode.enableVisualFormatting": "true",
+    "cf.first.check.clang-format": "false",
+    "cidr.known.project.marker": "true",
+    "com.google.services.firebase.aqiPopupShown": "true",
+    "git-widget-placeholder": "main",
+    "kotlin-language-version-configured": "true",
+    "last_opened_file_path": "C:/Users/Somya/OneDrive/Desktop/Network/android-app",
+    "settings.editor.selected.configurable": "templates.modelproviders.configurable"
+  }
+}]]></component>
+  <component name="RunManager">
+    <configuration name="app" type="AndroidRunConfigurationType" factoryName="Android App" activateToolWindowBeforeRun="false">
+      <module name="NetworkMCQ.app" />
+      <option name="ANDROID_RUN_CONFIGURATION_SCHEMA_VERSION" value="1" />
+      <option name="DEPLOY" value="true" />
+      <option name="DEPLOY_APK_FROM_BUNDLE" value="false" />
+      <option name="DEPLOY_AS_INSTANT" value="false" />
+      <option name="ARTIFACT_NAME" value="" />
+      <option name="PM_INSTALL_OPTIONS" value="" />
+      <option name="ALL_USERS" value="false" />
+      <option name="ALWAYS_INSTALL_WITH_PM" value="false" />
+      <option name="ALLOW_ASSUME_VERIFIED" value="false" />
+      <option name="CLEAR_APP_STORAGE" value="false" />
+      <option name="DYNAMIC_FEATURES_DISABLED_LIST" value="" />
+      <option name="ACTIVITY_EXTRA_FLAGS" value="" />
+      <option name="MODE" value="default_activity" />
+      <option name="RESTORE_ENABLED" value="false" />
+      <option name="RESTORE_FILE" value="" />
+      <option name="RESTORE_FRESH_INSTALL_ONLY" value="false" />
+      <option name="CLEAR_LOGCAT" value="false" />
+      <option name="SHOW_LOGCAT_AUTOMATICALLY" value="false" />
+      <option name="TARGET_SELECTION_MODE" value="DEVICE_AND_SNAPSHOT_COMBO_BOX" />
+      <option name="SELECTED_CLOUD_MATRIX_CONFIGURATION_ID" value="-1" />
+      <option name="SELECTED_CLOUD_MATRIX_PROJECT_ID" value="" />
+      <option name="DEBUGGER_TYPE" value="Auto" />
+      <Auto>
+        <option name="USE_JAVA_AWARE_DEBUGGER" value="false" />
+        <option name="SHOW_STATIC_VARS" value="true" />
+        <option name="WORKING_DIR" value="" />
+        <option name="TARGET_LOGGING_CHANNELS" value="lldb process:gdb-remote packets" />
+        <option name="SHOW_OPTIMIZED_WARNING" value="true" />
+        <option name="ATTACH_ON_WAIT_FOR_DEBUGGER" value="false" />
+        <option name="DEBUG_SANDBOX_SDK" value="false" />
+      </Auto>
+      <Hybrid>
+        <option name="USE_JAVA_AWARE_DEBUGGER" value="false" />
+        <option name="SHOW_STATIC_VARS" value="true" />
+        <option name="WORKING_DIR" value="" />
+        <option name="TARGET_LOGGING_CHANNELS" value="lldb process:gdb-remote packets" />
+        <option name="SHOW_OPTIMIZED_WARNING" value="true" />
+        <option name="ATTACH_ON_WAIT_FOR_DEBUGGER" value="false" />
+        <option name="DEBUG_SANDBOX_SDK" value="false" />
+      </Hybrid>
+      <Java>
+        <option name="ATTACH_ON_WAIT_FOR_DEBUGGER" value="false" />
+        <option name="DEBUG_SANDBOX_SDK" value="false" />
+      </Java>
+      <Native>
+        <option name="USE_JAVA_AWARE_DEBUGGER" value="false" />
+        <option name="SHOW_STATIC_VARS" value="true" />
+        <option name="WORKING_DIR" value="" />
+        <option name="TARGET_LOGGING_CHANNELS" value="lldb process:gdb-remote packets" />
+        <option name="SHOW_OPTIMIZED_WARNING" value="true" />
+        <option name="ATTACH_ON_WAIT_FOR_DEBUGGER" value="false" />
+        <option name="DEBUG_SANDBOX_SDK" value="false" />
+      </Native>
+      <Profilers>
+        <option name="ADVANCED_PROFILING_ENABLED" value="false" />
+        <option name="STARTUP_PROFILING_ENABLED" value="false" />
+        <option name="STARTUP_CPU_PROFILING_ENABLED" value="false" />
+        <option name="STARTUP_CPU_PROFILING_CONFIGURATION_NAME" value="Java/Kotlin Method Sample (legacy)" />
+        <option name="STARTUP_NATIVE_MEMORY_PROFILING_ENABLED" value="false" />
+        <option name="NATIVE_MEMORY_SAMPLE_RATE_BYTES" value="2048" />
+      </Profilers>
+      <option name="DEEP_LINK" value="" />
+      <option name="ACTIVITY" value="" />
+      <option name="ACTIVITY_CLASS" value="" />
+      <option name="SEARCH_ACTIVITY_IN_GLOBAL_SCOPE" value="false" />
+      <option name="SKIP_ACTIVITY_VALIDATION" value="false" />
+      <method v="2">
+        <option name="Android.Gradle.BeforeRunTask" enabled="true" />
+      </method>
+    </configuration>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="b3d3add1-26b0-4080-bc85-35760d5385c0" name="Changes" comment="" />
+      <created>1781762230913</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1781762230913</updated>
+    </task>
+    <servers />
+  </component>
+  <component name="play_dynamic_filters_status">
+    <option name="appIdToCheckInfo">
+      <map>
+        <entry key="com.example.networkmcq">
+          <value>
+            <CheckInfo lastCheckTimestamp="1784540106809" />
+          </value>
+        </entry>
+        <entry key="com.example.networkmcq.test">
+          <value>
+            <CheckInfo lastCheckTimestamp="1784540106846" />
+          </value>
+        </entry>
+      </map>
+    </option>
+  </component>
+</project>
